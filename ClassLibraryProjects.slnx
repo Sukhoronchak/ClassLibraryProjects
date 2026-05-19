@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ShowCase/ShowCase.csproj" Id="32a51801-7e7d-4d02-9739-8cf0118d29c5" />
+  <Project Path="StringLibrary/StringLibrary.csproj" Id="665744b0-6730-4509-932d-1da3b32e967f" />
+  <Project Path="StringLibraryTest/StringLibraryTest.csproj" Id="50d75e19-2ac9-4ea7-bbe3-5b8c6e173faa" />
+</Solution>
